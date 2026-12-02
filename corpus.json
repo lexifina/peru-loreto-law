@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/loreto/acts",
+ "path": "peru/loreto/acts",
+ "acts": 105,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Loreto",
+ "name": "Loreto",
+ "code": "PE-LOR",
+ "language": "es",
+ "coverage": "105 acts, 105 dated versions from 2007-05-08 to 2026-10-24; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2007-05-08",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Loreto.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
